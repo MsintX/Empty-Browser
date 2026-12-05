@@ -36,66 +36,32 @@ namespace App3.SettingsPages
             TitleBar.ButtonInactiveBackgroundColor = Colors.Transparent;
             Window.Current.SetTitleBar(AppTitleBar);
 
-            LeftBar.Visibility = Visibility.Visible;
-            NavigationButtons.HorizontalAlignment = HorizontalAlignment.Left;
-            NavigationButtons.VerticalAlignment = VerticalAlignment.Center;
-            NavigationButtons.Orientation = Orientation.Vertical;
-            NavigationButtons.Margin = new Thickness(2, 0, 0, 0);
-            ContentFrame.Margin = new Thickness(68, 0, 0, 0);
-
             ContentFrame.Navigate(typeof(SettingsPages.Appearance));
-            NavAppearanceButton.IsChecked = true;
-            NavBrowseButton.IsChecked = false;
-            NavFileButton.IsChecked = false;
-            NavAboutButton.IsChecked = false;
+            SettingsNavigationView.SelectedItem = NavAppearanceItem;
         }
 
-        private void NavBrowseButton_Click(object sender, RoutedEventArgs e)
+        private void SettingsNavigationView_ItemInvoked(Microsoft.UI.Xaml.Controls.NavigationView sender, Microsoft.UI.Xaml.Controls.NavigationViewItemInvokedEventArgs args)
         {
-            if (ContentFrame.CurrentSourcePageType != typeof(SettingsPages.Browse))
-            {
-                ContentFrame.Navigate(typeof(SettingsPages.Browse), null, new SuppressNavigationTransitionInfo());
-            }
-            NavAppearanceButton.IsChecked = false;
-            NavBrowseButton.IsChecked = true;
-            NavFileButton.IsChecked = false;
-            NavAboutButton.IsChecked = false;
-        }
+            var item = args.InvokedItemContainer as Microsoft.UI.Xaml.Controls.NavigationViewItem;
+            var destination = item?.Tag as string;
 
-        private void NavAboutButton_Click(object sender, RoutedEventArgs e)
-        {
-            if (ContentFrame.CurrentSourcePageType != typeof(SettingsPages.About))
+            switch (destination)
             {
-                ContentFrame.Navigate(typeof(SettingsPages.About), null, new SuppressNavigationTransitionInfo());
+                case "Appearance":
+                    ContentFrame.Navigate(typeof(SettingsPages.Appearance), null, new SuppressNavigationTransitionInfo());
+                    break;
+                case "Browse":
+                    ContentFrame.Navigate(typeof(SettingsPages.Browse), null, new SuppressNavigationTransitionInfo());
+                    break;
+                case "File":
+                    ContentFrame.Navigate(typeof(SettingsPages.File), null, new SuppressNavigationTransitionInfo());
+                    break;
+                case "About":
+                    ContentFrame.Navigate(typeof(SettingsPages.About), null, new SuppressNavigationTransitionInfo());
+                    break;
             }
-            NavAppearanceButton.IsChecked = false;
-            NavBrowseButton.IsChecked = false;
-            NavFileButton.IsChecked = false;
-            NavAboutButton.IsChecked = true;
-        }
 
-        private void NavFileButton_Click(object sender, RoutedEventArgs e)
-        {
-            if (ContentFrame.CurrentSourcePageType != typeof(SettingsPages.File))
-            {
-                ContentFrame.Navigate(typeof(SettingsPages.File), null, new SuppressNavigationTransitionInfo());
-            }
-            NavAppearanceButton.IsChecked = false;
-            NavBrowseButton.IsChecked = false;
-            NavFileButton.IsChecked = true;
-            NavAboutButton.IsChecked = false;
-        }
-
-        private void NavAppearanceButton_Click(object sender, RoutedEventArgs e)
-        {
-            if (ContentFrame.CurrentSourcePageType != typeof(SettingsPages.Appearance))
-            {
-                ContentFrame.Navigate(typeof(SettingsPages.Appearance), null, new SuppressNavigationTransitionInfo());
-            }
-            NavAppearanceButton.IsChecked = true;
-            NavBrowseButton.IsChecked = false;
-            NavFileButton.IsChecked = false;
-            NavAboutButton.IsChecked = false;
+            SettingsNavigationView.IsPaneOpen = false;
         }
 
         double vTX = 0, dTT = 0, lTT = 0;

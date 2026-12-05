@@ -12,35 +12,42 @@
     <Grid HorizontalAlignment="Stretch" VerticalAlignment="Stretch" x:Uid="A设置">
         <Grid HorizontalAlignment="Stretch" MinWidth="360" ManipulationDelta="Grid_ManipulationDelta" ManipulationMode="TranslateX" ManipulationCompleted="Grid_ManipulationCompleted" ManipulationStarted="Grid_ManipulationStarted">
             <Grid Name="NavigationBar">
-                <Button Name="LeftBar" IsTabStop="False" IsEnabled="True" CornerRadius="0" VerticalAlignment="Stretch" HorizontalAlignment="Left" x:Uid="W导航栏" Margin="-2,-2,0,-2"/>
-                <Grid Background="Transparent" VerticalAlignment="Stretch" HorizontalAlignment="Left" x:Uid="W导航栏" Margin="-2,-2,0,-2"/>
-                <StackPanel Name="NavigationButtons">
-                    <ToggleButton x:Uid="W外观" Name="NavAppearanceButton" Background="Transparent" BorderBrush="Transparent"   Height="64" CornerRadius="8" IsChecked="False" Click="NavAppearanceButton_Click" Margin="0,0,4,4">
-                        <StackPanel>
-                            <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE771;" Margin="4,4,4,4"/>
-                            <TextBlock x:Uid="T外观2" HorizontalAlignment="Center" FontSize="12" FontFamily="HarmonyOS Sans SC"/>
-                        </StackPanel>
-                    </ToggleButton>
-                    <ToggleButton x:Uid="W浏览" Name="NavBrowseButton" Background="Transparent" BorderBrush="Transparent"   Height="64" CornerRadius="8" IsChecked="False" Click="NavBrowseButton_Click" Margin="0,0,4,4">
-                        <StackPanel>
-                            <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xF6FA;" Margin="4,4,4,4"/>
-                            <TextBlock x:Uid="T浏览2" HorizontalAlignment="Center" FontSize="12" FontFamily="HarmonyOS Sans SC"/>
-                        </StackPanel>
-                    </ToggleButton>
-                    <ToggleButton x:Uid="W存储" Name="NavFileButton" Background="Transparent" BorderBrush="Transparent"   Height="64" CornerRadius="8" IsChecked="False" Click="NavFileButton_Click" Margin="0,0,4,4">
-                        <StackPanel>
-                            <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE8B7;" Margin="4,4,4,4"/>
-                            <TextBlock x:Uid="T存储2" HorizontalAlignment="Center" FontSize="12" FontFamily="HarmonyOS Sans SC"/>
-                        </StackPanel>
-                    </ToggleButton>
-                    <ToggleButton x:Uid="W关于" Name="NavAboutButton" Background="Transparent" BorderBrush="Transparent"   Height="64" CornerRadius="8" IsChecked="False" Click="NavAboutButton_Click" Margin="0,0,4,4">
-                        <StackPanel>
-                            <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE946;" Margin="4,4,4,4" />
-                            <TextBlock x:Uid="T关于2" HorizontalAlignment="Center" FontSize="12" FontFamily="HarmonyOS Sans SC"/>
-                        </StackPanel>
-                    </ToggleButton>
-                </StackPanel>
-                <Frame Name="ContentFrame" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                <muxc:NavigationView
+                    x:Name="SettingsNavigationView"
+                    PaneDisplayMode="LeftMinimal"
+                    IsPaneOpen="False"
+                    IsBackButtonVisible="Collapsed"
+                    IsSettingsVisible="False"
+                    ItemInvoked="SettingsNavigationView_ItemInvoked"
+                    Margin="0,32,0,0">
+                    <muxc:NavigationView.MenuItems>
+                        <muxc:NavigationViewItem x:Name="NavAppearanceItem" x:Uid="W外观" Tag="Appearance">
+                            <muxc:NavigationViewItem.Icon>
+                                <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE771;"/>
+                            </muxc:NavigationViewItem.Icon>
+                            <TextBlock x:Uid="T外观2" FontFamily="HarmonyOS Sans SC"/>
+                        </muxc:NavigationViewItem>
+                        <muxc:NavigationViewItem x:Uid="W浏览" Tag="Browse">
+                            <muxc:NavigationViewItem.Icon>
+                                <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xF6FA;"/>
+                            </muxc:NavigationViewItem.Icon>
+                            <TextBlock x:Uid="T浏览2" FontFamily="HarmonyOS Sans SC"/>
+                        </muxc:NavigationViewItem>
+                        <muxc:NavigationViewItem x:Uid="W存储" Tag="File">
+                            <muxc:NavigationViewItem.Icon>
+                                <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE8B7;"/>
+                            </muxc:NavigationViewItem.Icon>
+                            <TextBlock x:Uid="T存储2" FontFamily="HarmonyOS Sans SC"/>
+                        </muxc:NavigationViewItem>
+                        <muxc:NavigationViewItem x:Uid="W关于" Tag="About">
+                            <muxc:NavigationViewItem.Icon>
+                                <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE946;"/>
+                            </muxc:NavigationViewItem.Icon>
+                            <TextBlock x:Uid="T关于2" FontFamily="HarmonyOS Sans SC"/>
+                        </muxc:NavigationViewItem>
+                    </muxc:NavigationView.MenuItems>
+                    <Frame x:Name="ContentFrame" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+                </muxc:NavigationView>
             </Grid>
 
             <Grid Name="WinTitleBar">
