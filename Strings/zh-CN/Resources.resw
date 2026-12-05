@@ -594,4 +594,7 @@
   <data name="C移动" xml:space="preserve">
     <value>移动</value>
   </data>
+  <data name="T特别鸣谢.Text" xml:space="preserve">
+    <value>特别鸣谢</value>
+  </data>
 </root>
