@@ -207,7 +207,7 @@
   <data name="A依赖 &amp; 参考.AutomationProperties.Name" xml:space="preserve">
     <value>依赖 &amp; 参考</value>
   </data>
-  <data name="T浏海.Text" xml:space="preserve">
+  <data name="TEmptyBrowser.Text" xml:space="preserve">
     <value>∅ Browser</value>
   </data>
   <data name="C版本" xml:space="preserve">
@@ -561,7 +561,7 @@
   <data name="D重启.Content" xml:space="preserve">
     <value>重启</value>
   </data>
-  <data name="A关于 浏海.AutomationProperties.Name" xml:space="preserve">
+  <data name="A关于 EmptyBrowser.AutomationProperties.Name" xml:space="preserve">
     <value>关于 ∅ Browser</value>
   </data>
   <data name="W导航栏.Width" xml:space="preserve">
