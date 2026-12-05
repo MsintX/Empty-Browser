@@ -1,4 +1,7 @@
-# 浏海
+# ∅ Browser
+
+∅ Browser 是基于 [Fringe（浏海）](https://github.com/MSEDGE-CORE/Fringe) 衍生的版本。感谢原项目及其贡献者。本项目遵循上游 MIT 许可证，并保留原作者的版权声明。
+
 下载地址
 1. 蓝奏云：https://msedge.lanzoul.com/b02kwki2f
 （密码：MSEDGE）

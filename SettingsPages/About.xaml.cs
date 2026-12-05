@@ -33,19 +33,25 @@ namespace App3.SettingsPages
         private void ProjectHome_Click(object sender, RoutedEventArgs e)
         {
             Browser.SettingsBack_Click(sender, e);
-            MainPage.Browser.AddTab("https://github.com/MSEDGE-CORE/Fringe");
+            MainPage.Browser.AddTab("https://github.com/MsintX/Empty-Browser");
         }
 
         private void CheckForUpdate_Click(object sender, RoutedEventArgs e)
         {
             Browser.SettingsBack_Click(sender, e);
-            MainPage.Browser.AddTab("https://github.com/MSEDGE-CORE/Fringe/releases");
+            MainPage.Browser.AddTab("https://github.com/MsintX/Empty-Browser/releases");
         }
 
         private void SendFeedBack_Click(object sender, RoutedEventArgs e)
         {
             Browser.SettingsBack_Click(sender, e);
-            MainPage.Browser.AddTab("https://github.com/MSEDGE-CORE/Fringe/issues");
+            MainPage.Browser.AddTab("https://github.com/MsintX/Empty-Browser/issues");
+        }
+
+        private void LinkFringe_Click(object sender, RoutedEventArgs e)
+        {
+            Browser.SettingsBack_Click(sender, e);
+            MainPage.Browser.AddTab("https://github.com/MSEDGE-CORE/Fringe");
         }
 
         private void LinkWinUI_Click(object sender, RoutedEventArgs e)

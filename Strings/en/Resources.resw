@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="AppDisplayName" xml:space="preserve">
-    <value>Fringe G</value>
+    <value>∅ Browser G</value>
   </data>
   <data name="T关于.Text" xml:space="preserve">
     <value>About</value>
@@ -208,7 +208,7 @@
     <value>References</value>
   </data>
   <data name="T浏海.Text" xml:space="preserve">
-    <value>Fringe</value>
+    <value>∅ Browser</value>
   </data>
   <data name="C版本" xml:space="preserve">
     <value>Version: </value>
@@ -382,7 +382,7 @@
     <value>Clear History</value>
   </data>
   <data name="T下载的文件将会保存至.Text" xml:space="preserve">
-    <value>Download to "Download / Fringe"</value>
+    <value>Download to "Download / ∅ Browser"</value>
   </data>
   <data name="D清空.Content" xml:space="preserve">
     <value>Clear</value>
@@ -562,7 +562,7 @@
     <value>Restart</value>
   </data>
   <data name="A关于 浏海.AutomationProperties.Name" xml:space="preserve">
-    <value>About Fringe Browser</value>
+    <value>About ∅ Browser Browser</value>
   </data>
   <data name="W导航栏.Width" xml:space="preserve">
     <value>80</value>

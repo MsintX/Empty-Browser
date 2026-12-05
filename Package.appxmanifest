@@ -50,19 +50,19 @@
         <uap:Extension Category="windows.protocol">
           <uap:Protocol Name="fringe">
             <uap:Logo>Assets/WindowIcon.png</uap:Logo>
-            <uap:DisplayName>浏海</uap:DisplayName>
+            <uap:DisplayName>∅ Browser</uap:DisplayName>
           </uap:Protocol>
         </uap:Extension>
         <uap:Extension Category="windows.protocol">
           <uap:Protocol Name="http">
             <uap:Logo>Assets/WindowIcon.png</uap:Logo>
-            <uap:DisplayName>浏海</uap:DisplayName>
+            <uap:DisplayName>∅ Browser</uap:DisplayName>
           </uap:Protocol>
         </uap:Extension>
         <uap:Extension Category="windows.protocol">
           <uap:Protocol Name="https">
             <uap:Logo>Assets/WindowIcon.png</uap:Logo>
-            <uap:DisplayName>浏海</uap:DisplayName>
+            <uap:DisplayName>∅ Browser</uap:DisplayName>
           </uap:Protocol>
         </uap:Extension>
       </Extensions>

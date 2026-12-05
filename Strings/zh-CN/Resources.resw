@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="AppDisplayName" xml:space="preserve">
-    <value>浏海 G</value>
+    <value>∅ Browser G</value>
   </data>
   <data name="T关于.Text" xml:space="preserve">
     <value>关于</value>
@@ -208,7 +208,7 @@
     <value>依赖 &amp; 参考</value>
   </data>
   <data name="T浏海.Text" xml:space="preserve">
-    <value>浏海</value>
+    <value>∅ Browser</value>
   </data>
   <data name="C版本" xml:space="preserve">
     <value>版本：</value>
@@ -382,7 +382,7 @@
     <value>确定清空历史记录</value>
   </data>
   <data name="T下载的文件将会保存至.Text" xml:space="preserve">
-    <value>下载的文件将会保存至 “下载 / 浏海” 中</value>
+    <value>下载的文件将会保存至 “下载 / ∅ Browser” 中</value>
   </data>
   <data name="D清空.Content" xml:space="preserve">
     <value>清空</value>
@@ -562,7 +562,7 @@
     <value>重启</value>
   </data>
   <data name="A关于 浏海.AutomationProperties.Name" xml:space="preserve">
-    <value>关于 浏海</value>
+    <value>关于 ∅ Browser</value>
   </data>
   <data name="W导航栏.Width" xml:space="preserve">
     <value>70</value>
